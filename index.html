@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS Grid Layout Centered</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background: #1c1c1c;
+            color: #f5f5f5;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #ff79c6;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            justify-content: center; 
+            gap: 20px;
+            max-width: 1200px; 
+            margin: 0 auto;
+        }
+
+        .grid-item {
+            background: #2c2c2c;
+            border: 2px solid #ff79c6;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .grid-item img {
+            width: 100%;
+            display: block;
+        }
+
+        .grid-item h3 {
+            padding: 10px;
+            text-align: center;
+            color: #ff79c6;
+        }
+
+        .grid-item p {
+            padding: 0 10px 10px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #dcdcdc;
+        }
+
+        .songs {
+            background: #1c1c1c;
+            padding: 10px;
+            border-top: 1px solid #ff79c6;
+            width: 100%;
+        }
+
+        .songs h4 {
+            color: #ff79c6;
+            margin-bottom: 5px;
+            font-size: 1rem;
+            text-align: center;
+        }
+
+        .songs ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .songs ul li {
+            font-size: 0.85rem;
+            text-align: center;
+            margin: 3px 0;
+            color: #dcdcdc;
+        }
+
+        .grid-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(255, 121, 198, 0.5);
+        }
+
+        @media (max-width: 600px) {
+            .grid-item h3 {
+                font-size: 1rem;
+            }
+            .songs h4 {
+                font-size: 0.9rem;
+            }
+            .songs ul li {
+                font-size: 0.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>BTS Members & Songs</h1>
+    <div class="grid-container">
+        <div class="grid-item">
+            <img src="RM.jpeg" alt="RM">
+            <h3>RM</h3>
+            <p>Leader & Rapper</p>
+            <div class="songs">
+                <h4>Popular Songs</h4>
+                <ul>
+                    <li>Do You</li>
+                    <li>Forever Rain</li>
+                    <li>Bicycle</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="grid-item">
+            <img src="jin.jpeg" alt="Jin">
+            <h3>Jin</h3>
+            <p>Vocalist & Visual</p>
+            <div class="songs">
+                <h4>Popular Songs</h4>
+                <ul>
+                    <li>Awake</li>
+                    <li>Epiphany</li>
+                    <li>Moon</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="grid-item">
+            <img src="suga.jpeg" alt="Suga">
+            <h3>Suga</h3>
+            <p>Rapper & Producer</p>
+            <div class="songs">
+                <h4>Popular Songs</h4>
+                <ul>
+                    <li>Daechwita</li>
+                    <li>Shadow</li>
+                    <li>Interlude: Set Me Free</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="grid-item">
+            <img src="j-hope.jpeg" alt="J-Hope">
+            <h3>J-Hope</h3>
+            <p>Rapper & Dancer</p>
+            <div class="songs">
+                <h4>Popular Songs</h4>
+                <ul>
+                    <li>Chicken Noodle Soup</li>
+                    <li>Hope World</li>
+                    <li>Airplane</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="grid-item">
+            <img src="jimin.jpeg" alt="Jimin">
+            <h3>Jimin</h3>
+            <p>Vocalist & Dancer</p>
+            <div class="songs">
+                <h4>Popular Songs</h4>
+                <ul>
+                    <li>Lie</li>
+                    <li>Serendipity</li>
+                    <li>Filter</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="grid-item">
+            <img src="v.jpeg" alt="V">
+            <h3>V</h3>
+            <p>Vocalist & Visual</p>
+            <div class="songs">
+                <h4>Popular Songs</h4>
+                <ul>
+                    <li>Singularity</li>
+                    <li>Stigma</li>
+                    <li>Sweet Night</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="grid-item">
+            <img src="jungkook.jpeg" alt="Jungkook">
+            <h3>Jungkook</h3>
+            <p>Main Vocalist & Dancer</p>
+            <div class="songs">
+                <h4>Popular Songs</h4>
+                <ul>
+                    <li>Euphoria</li>
+                    <li>My Time</li>
+                    <li>Still With You</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
